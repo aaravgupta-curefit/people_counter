@@ -479,9 +479,9 @@ def count_unique_people_in_video(video_path, model, detection_threshold=0.5, sam
 
     max_age = 4
     min_hits = 2
-    single_frame_confirm_confidence = 0.6
-    min_bbox_area_ratio = 0.0020
-    min_new_track_confidence = 0.55
+    single_frame_confirm_confidence = 0.55
+    min_bbox_area_ratio = 0.0018
+    min_new_track_confidence = 0.6
     high_match_min_iou = 0.35
     low_match_min_iou = 0.15
     low_confidence_track_thresh = detection_threshold

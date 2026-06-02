@@ -1,0 +1,16 @@
+This file is purely for my reference and noting down issues that need to be addressed or things that need to be done 
+
+
+1. the current version(V1) of people_counter.py does not use the iou threshold even though it has been mentioned in the code in the count_unique_people_in_video function
+
+2. The script counts tracks that are either:
+    stable
+    or seen very recently near the end
+So the final count is based on tracks that still exist in active_tracks after processing the video. It is not a permanent count of every track ever created.
+
+3. Confusion matrix metrics:
+Accuracy = (TP + TN) / (TP + TN + FP + FN)
+Precision = TP / (TP + FP)
+Recall = TP / (TP + FN)
+Specificity = TN / (TN + FP)
+F1 Score = 2 * Precision * Recall / (Precision + Recall)
