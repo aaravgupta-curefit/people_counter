@@ -1,0 +1,12 @@
+video_path,status,evidence_rank,frame_idx,det_confidence,bbox_xyxy,bbox_area,aspect_ratio,accepted_by_counter,boxed_frame_path,crop_path,reason_label,reason_family,verdict,why_detector_might_confuse_it,visual_cues,is_likely_actual_person,llm_confidence,needs_human_review,llm_error
+https://ops-tower.curefit.co/api/v1/events/evidence?s3_key=CAMERA_SERVICE/2026-04-12/16/52/1776012764820142.mp4&content_type=video/mp4,no_person_evidence_found,,,,,,,,,,,,,,,,,,
+https://ops-tower.curefit.co/api/v1/events/evidence?s3_key=CAMERA_SERVICE/2026-04-13/17/44/1776102255143204.mp4&content_type=video/mp4,no_person_evidence_found,,,,,,,,,,,,,,,,,,
+https://ops-tower.curefit.co/api/v1/events/evidence?s3_key=CAMERA_SERVICE/2026-04-11/17/42/1775929346233115.mp4&content_type=video/mp4,no_person_evidence_found,,,,,,,,,,,,,,,,,,
+https://ops-tower.curefit.co/api/v1/events/evidence?s3_key=CAMERA_SERVICE/2026-04-13/17/23/1776100993946133.mp4&content_type=video/mp4,gemini_failed,1.0,10.0,0.7574911117553711,"[94.48, 64.13, 288.37, 354.82]",56359.22,1.499,True,fp_audit_debug/row0004_ev01_boxed.jpg,fp_audit_debug/row0004_ev01_crop.jpg,,,,,[],,,,404 Client Error: Not Found for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyC0XfrhrztNrl7IV8JJKfS7B1Uf-xJnHi4
+https://ops-tower.curefit.co/api/v1/events/evidence?s3_key=CAMERA_SERVICE/2026-04-11/17/34/1775928854603743.mp4&content_type=video/mp4,no_person_evidence_found,,,,,,,,,,,,,,,,,,
+https://ops-tower.curefit.co/api/v1/events/evidence?s3_key=CAMERA_SERVICE/2026-04-12/17/12/1776013968637565.mp4&content_type=video/mp4,no_person_evidence_found,,,,,,,,,,,,,,,,,,
+https://ops-tower.curefit.co/api/v1/events/evidence?s3_key=CAMERA_SERVICE/2026-04-13/17/14/1776100454139301.mp4&content_type=video/mp4,no_person_evidence_found,,,,,,,,,,,,,,,,,,
+https://ops-tower.curefit.co/api/v1/events/evidence?s3_key=CAMERA_SERVICE/2026-04-12/16/32/1776011537553611.mp4&content_type=video/mp4,no_person_evidence_found,,,,,,,,,,,,,,,,,,
+https://ops-tower.curefit.co/api/v1/events/evidence?s3_key=CAMERA_SERVICE/2026-04-11/17/22/1775928130117340.mp4&content_type=video/mp4,no_person_evidence_found,,,,,,,,,,,,,,,,,,
+https://ops-tower.curefit.co/api/v1/events/evidence?s3_key=CAMERA_SERVICE/2026-04-11/17/34/1775928841331771.mp4&content_type=video/mp4,no_person_evidence_found,,,,,,,,,,,,,,,,,,
+https://ops-tower.curefit.co/api/v1/events/evidence?s3_key=CAMERA_SERVICE/2026-04-13/16/54/1776099256804622.mp4&content_type=video/mp4,no_person_evidence_found,,,,,,,,,,,,,,,,,,
